@@ -4,3 +4,8 @@ run/
 build/
 bin/
 .vscode/
+.idea/
+*.class
+*.log
+.DS_Store
+Thumbs.db
