@@ -1,0 +1,55 @@
+{
+
+  "world_singularity.configuration.title": "world singularity Configs",
+  "world_singularity.configuration.section.world_singularity.common.toml": "world singularity Configs",
+  "world_singularity.configuration.section.world_singularity.common.toml.title": "world singularity Configs",
+  "world_singularity.configuration.items": "Item List",
+  "world_singularity.configuration.logDirtBlock": "Log Dirt Block",
+  "world_singularity.configuration.magicNumberIntroduction": "Magic Number Text",
+  "world_singularity.configuration.magicNumber": "Magic Number",
+  "config.jade.plugin_world_singularity.anchor": "Singularity Anchor",
+  "config.jade.plugin_world_singularity.spatial_shrinker": "Spatial Shrinker",
+  "item.world_singularity.spatial_rope": "Spatial Rope",
+  "item.world_singularity.singularity_graph": "Singularity Graph",
+  "item.world_singularity.parachute": "Parachute",
+  "jade.modName.world_singularity": "World Singularity",
+
+  "block.world_singularity.spatial_shrinker": "Spatial Shrinker",
+  "block.world_singularity.singularity_scanner": "Singularity Scanner",
+  "block.world_singularity.singularity_anchor": "Singularity Anchor",
+  "block.world_singularity.singularity_normalizer": "Singularity Normalizer",
+
+  "itemGroup.world_singularity": "World Singularity",
+
+  "gui.world_singularity.structures": "Structures",
+  "gui.world_singularity.singularities": "Singularities",
+  "gui.world_singularity.rename_anchor": "Rename Anchor",
+
+  "message.world_singularity.structure_not_found": "Structure not found",
+  "message.world_singularity.anchor_saved": "Anchor saved",
+  "message.world_singularity.anchor_renamed": "Anchor renamed",
+  "message.world_singularity.rope_not_bound": "Rope is not bound",
+  "message.world_singularity.rope_cant_find_dim": "Target dimension not found",
+  "message.world_singularity.rope_missing_anchor": "Bound anchor is missing",
+  "message.world_singularity.not_enough_materials": "Not enough materials",
+  "message.world_singularity.anchor_recorded": "Recorded singularity: %s",
+  "message.world_singularity.structure_registry_missing": "Missing structure registry: %s",
+  "message.world_singularity.structure_not_found2": "Structure not found: %s",
+  "message.world_singularity.structure_found": "Structure found: %s @ %s, %s",
+  "message.world_singularity.rope_bound": "Spatial Rope bound to: %s",
+  
+  "tooltip.world_singularity.spatial_rope.bound_name": "Bound to: %s",
+  "tooltip.world_singularity.spatial_rope.bound": "Bound to anchor",
+  "tooltip.world_singularity.spatial_rope.unbound": "Not bound",
+  "tooltip.world_singularity.spatial_rope.bind": "Right-click an anchor to bind",
+  "tooltip.world_singularity.spatial_rope.teleport": "Right-click to teleport to the bound anchor",
+  "tooltip.world_singularity.spatial_rope.bound_pos": "Bound position: %s, %s, %s",
+  "tooltip.world_singularity.spatial_rope.bound_dimension": "Dimension: %s",
+  "tooltip.world_singularity.parachute.use": "Hold to fall slowly",
+  "tooltip.world_singularity.shrinker.use": "Insert a Singularity Graph and power with redstone pulse",
+  "tooltip.world_singularity.shrinker.area": "Teleports entities in a 3x3x3 area above the block",
+  "tooltip.world_singularity.shrinker.paper": "Paper names can be used as coordinates",
+  "tooltip.world_singularity.shrinker.warning": "Graph teleportation places entities at Y=320",
+  "tooltip.world_singularity.shrinker.parachute": "Bring a parachute!"
+
+}

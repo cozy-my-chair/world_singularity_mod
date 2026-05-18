@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="world_singularity"
+version="1.0"
+displayName="World Singularity"
+description="Singularity exploration mod"

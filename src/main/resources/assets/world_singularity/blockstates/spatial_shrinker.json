@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "world_singularity:block/spatial_shrinker" }
+  }
+}

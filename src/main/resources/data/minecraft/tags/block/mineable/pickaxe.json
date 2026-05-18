@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "world_singularity:spatial_shrinker",
+    "world_singularity:singularity_scanner",
+    "world_singularity:singularity_anchor"
+  ]
+}
